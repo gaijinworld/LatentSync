@@ -11,6 +11,15 @@
 
 ## 🔥 Updates
 
+- `2025-06-20`: Update the demo in the README.md (a229c39)
+- `2025-06-18`: Merge pull request #280 from fat-tire/fat-tire-quick-fix (e73d881)
+- `2025-06-17`: Fix another bug in gradio_app.py success (43d562e)
+- `2025-06-17`: Fix a bug in gradio_app.py (f5040cf)
+- `2025-06-16`: Simplify the code in lipsync_pipeline.py (19d6ae6)
+- `2025-06-16`: Merge pull request #276 from zecloud/fix-fps (33694ca)
+- `2025-06-15`: fix fps used in video creation (7f3529e)
+- `2025-06-13`: Fix a bug in gradio_app.py (dcaeb99)
+
 - `2025/06/11`: We released **LatentSync 1.6**, which is trained on 512 $\times$ 512 resolution videos to mitigate the blurriness problem. Watch the demo [here](docs/changelog_v1.6.md).
 
 - `2025/03/14`: We released **LatentSync 1.5**, which **(1)** improves temporal consistency via adding temporal layer, **(2)** improves performance on Chinese videos and **(3)** reduces the VRAM requirement of the stage2 training to **20 GB** through a series of optimizations. Learn more details [here](docs/changelog_v1.5.md).
